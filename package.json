@@ -1,0 +1,69 @@
+{
+  "name": "dsh-formulacheck",
+  "description": "Equation Numbers & References: Audit equation numbers, Trace Word bookmarks, Export symbol tables. Local processing in DeepSeek Harness. Review before exporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://github.com/gifts1912/formulacheck",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/formulacheck.git"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "公式编号",
+    "交叉引用",
+    "公式检查",
+    "公式引用",
+    "符号表",
+    "Word公式",
+    "引用断链",
+    "重复编号",
+    "equation numbering",
+    "equation check",
+    "cross reference",
+    "word equation",
+    "omml",
+    "bookmark",
+    "symbol table",
+    "docx",
+    "equation-numbering",
+    "equation-check",
+    "cross-reference",
+    "word-equation",
+    "symbol-table",
+    "deepseek-harness",
+    "dsh-plugin",
+    "local-first",
+    "formulacheck",
+    "dsh",
+    "dsh-bundle"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
